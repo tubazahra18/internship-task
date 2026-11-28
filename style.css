@@ -1,0 +1,78 @@
+#clubmenu{
+    color:rgb(103, 103, 202);
+    font-size:larger;
+}
+#clubmenu:hover{
+    color:rgb(135, 135, 193);
+}
+#academymenu{
+    color:rgb(84, 116, 212);
+    font-size:larger;
+}
+#academymenu:hover{
+    color:rgb(135, 135, 193);
+}
+#matchesmenu{
+    color:rgb(84, 116, 212);
+    font-size:larger;
+}
+#matchesmenu:hover{
+    color:rgb(135, 135, 193);
+}
+#tourmenu{
+    color:rgb(84, 116, 212);
+    font-size:larger;
+}
+#tourmenu:hover{
+    color:rgb(147, 147, 178);
+}
+.hero{
+    background-image:url(pics/WhatsApp\ Image\ 2026-11-27\ at\ 6.11.25\ PM.jpeg);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    width:100%;
+    height:100vh;
+    
+
+}
+#head1{
+    color:white;
+    
+    padding-top: 300px;
+    font-style:oblique;
+    font-weight:800;
+    margin-left:50px;
+    
+    
+}
+#para1{
+    color:white;
+    font-size:medium;
+    padding-left:50px;
+}
+.hero2{
+    background-image: url(pics/WhatsApp\ Image\ 2026-11-27\ at\ 7.28.57\ PM.jpeg);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    width:100%;
+    height: 150vh;
+
+}
+
+.hero3{
+    background-color:black;
+    width:100%;
+    height:30vh;
+    color:white;
+    padding-left:20px;
+    font-size:larger;
+    text-align:center;
+}
+.hero4{
+    background-color:rosybrown;
+    width:100%;
+    height:70vh;
+    text-align:center;
+}
